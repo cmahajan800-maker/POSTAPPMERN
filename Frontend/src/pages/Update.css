@@ -1,0 +1,230 @@
+
+.update-page {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc, #e0e7ff);
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.update-card {
+    width: 100%;
+    max-width: 650px;
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 15px 50px rgba(31, 41, 55, 0.10);
+    border: 1px solid #eef0f5;
+}
+
+.update-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.update-icon {
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 30px;
+    border-radius: 18px;
+}
+
+.update-tag {
+    color: #6366f1;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.update-header h2 {
+    color: #111827;
+    font-size: 29px;
+    font-weight: 750;
+    margin: 12px 0 8px;
+}
+
+.update-header p {
+    color: #7b8494;
+    font-size: 14px;
+    margin: 0;
+}
+
+.update-form-group {
+    margin-bottom: 25px;
+}
+
+.update-form-group label {
+    display: block;
+    color: #273449;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 10px;
+}
+
+.update-form-group input,
+.update-form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e1e5ed;
+    border-radius: 11px;
+    outline: none;
+    color: #1f2937;
+    background: #fafbff;
+    font-size: 14px;
+    transition: all 0.25s ease;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.update-form-group input {
+    height: 50px;
+}
+
+.update-form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.update-form-group input:focus,
+.update-form-group textarea:focus {
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.10);
+}
+
+.update-form-group input::placeholder,
+.update-form-group textarea::placeholder {
+    color: #a4adbb;
+}
+
+.update-form-group small {
+    display: block;
+    color: #929baa;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.update-actions {
+    display: flex;
+    gap: 13px;
+    margin-top: 32px;
+}
+
+.update-actions button {
+    flex: 1;
+    padding: 14px;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.cancel-btn {
+    background: #ffffff;
+    border: 1px solid #dfe3eb;
+    color: #4b5563;
+}
+
+.cancel-btn:hover:not(:disabled) {
+    background: #f3f4f6;
+}
+
+.save-btn {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    border: none;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.20);
+}
+
+.save-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.30);
+}
+
+.update-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.update-footer {
+    text-align: center;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #f0f1f5;
+    color: #9ca3af;
+    font-size: 12px;
+}
+
+.update-loading {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8fafc;
+    color: #4f46e5;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .update-page {
+        padding: 25px 14px;
+    }
+
+    .update-card {
+        padding: 25px 20px;
+    }
+
+    .update-header h2 {
+        font-size: 24px;
+    }
+
+    .update-actions {
+        flex-direction: column-reverse;
+    }
+}
+.update-image-preview {
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    background: #f1f2f7;
+}
+
+.update-image-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.change-image-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #efeeff;
+    color: #6259d6;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.change-image-btn:hover {
+    background: #dfddff;
+}
+
+.update-form-group small {
+    display: block;
+    margin-top: 10px;
+    color: #9299a8;
+}

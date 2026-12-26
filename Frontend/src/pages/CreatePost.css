@@ -1,0 +1,247 @@
+
+.create-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 55px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.create-wrapper {
+    max-width: 680px;
+    margin: auto;
+}
+
+.create-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.create-tag {
+    color: #635bdb;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.create-heading h1 {
+    font-size: 34px;
+    font-weight: 750;
+    color: #202438;
+    margin: 12px 0;
+}
+
+.create-heading p {
+    color: #777f91;
+    font-size: 15px;
+}
+
+.create-form {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(30, 40, 80, 0.07);
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    color: #252b40;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.form-group input:not([type="file"]),
+.form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #e1e5ee;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    color: #252b40;
+    background: #fff;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #7168e8;
+    box-shadow: 0 0 0 3px rgba(113, 104, 232, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group small {
+    display: block;
+    color: #9299a8;
+    margin-top: 8px;
+}
+
+.upload-box {
+    width: 100%;
+    min-height: 190px;
+    border: 2px dashed #cfd2ed;
+    border-radius: 13px;
+    background: #fafaff;
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.upload-box:hover {
+    border-color: #7168e8;
+    background: #f4f3ff;
+}
+
+.upload-content {
+    text-align: center;
+    padding: 25px;
+}
+
+.upload-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #ecebff;
+    color: #6259d6;
+    display: grid;
+    place-items: center;
+    font-size: 28px;
+    margin: 0 auto 15px;
+}
+
+.upload-content h4 {
+    font-size: 15px;
+    color: #30364b;
+    margin-bottom: 7px;
+}
+
+.upload-content p {
+    font-size: 12px;
+    color: #8c93a4;
+    margin: 0;
+}
+
+.preview-wrapper {
+    position: relative;
+    width: 100%;
+    height: 230px;
+}
+
+.preview-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(0, 0, 0, 0.35);
+    color: white;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.preview-wrapper:hover .preview-overlay {
+    opacity: 1;
+}
+
+.selected-file {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    font-size: 13px;
+    color: #26875b;
+    gap: 10px;
+}
+
+.selected-file button {
+    border: none;
+    background: transparent;
+    color: #e04c58;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.cancel-button,
+.publish-button {
+    border: none;
+    border-radius: 9px;
+    padding: 13px 22px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cancel-button {
+    background: #f0f1f5;
+    color: #454b5e;
+}
+
+.publish-button {
+    background: #635bdb;
+    color: white;
+}
+
+.publish-button:hover {
+    background: #5148c6;
+    transform: translateY(-1px);
+}
+
+.cancel-button:hover {
+    background: #e4e6ed;
+}
+
+.publish-button:disabled,
+.cancel-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.create-footer {
+    text-align: center;
+    color: #9399a7;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+@media (max-width: 576px) {
+    .create-page {
+        padding: 30px 14px;
+    }
+
+    .create-form {
+        padding: 22px 17px;
+    }
+
+    .create-heading h1 {
+        font-size: 28px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+}

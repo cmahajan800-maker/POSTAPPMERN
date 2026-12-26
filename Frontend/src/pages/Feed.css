@@ -1,0 +1,261 @@
+
+.feed-container {
+    min-height: 100vh;
+    background: #17191f;
+    padding: 50px 6%;
+    color: white;
+}
+
+/* Header */
+
+.feed-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.feed-label {
+    color: #818cf8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.feed-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 8px 0;
+    color: #ffffff;
+}
+
+.feed-header p {
+    color: #9ca3af;
+    margin: 0;
+}
+
+/* Create button */
+
+.create-btn {
+    background: #4f46e5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.create-btn:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Responsive grid */
+
+.feed-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.feed-grid-item {
+    min-width: 0;
+}
+
+/* Post card */
+
+.post-card {
+    background: #ffffff;
+    color: #1f2937;
+    border-radius: 16px;
+    padding: 24px;
+    min-height: 250px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+    box-sizing: border-box;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Card top */
+
+.post-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.post-badge {
+    background: #eef2ff;
+    color: #4f46e5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.post-dot {
+    color: #22c55e;
+    font-size: 12px;
+}
+
+/* Content */
+
+.post-title {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #111827;
+    overflow-wrap: anywhere;
+}
+
+.post-description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6b7280;
+    flex-grow: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+
+.post-footer {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 16px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-footer button {
+    flex: 1;
+    cursor: pointer;
+}
+
+.delete-btn,
+.update-btn {
+    border: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.update-btn {
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.update-btn:hover {
+    background: #4f46e5;
+    color: white;
+}
+
+/* Empty state */
+
+.empty-posts {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 80px 20px;
+    background: #22252d;
+    border: 1px dashed #444955;
+    border-radius: 16px;
+}
+
+.empty-icon {
+    font-size: 40px;
+    color: #818cf8;
+}
+
+.empty-posts h3 {
+    margin-top: 15px;
+}
+
+.empty-posts p {
+    color: #9ca3af;
+    margin: 15px 0 25px;
+}
+.post-image-container {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 15px 0;
+    background: #f1f1f1;
+}
+
+.post-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.post-image:hover {
+    transform: scale(1.05);
+}
+/* Tablet: 2 cards */
+
+@media (max-width: 992px) {
+    .feed-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile: 1 card */
+
+@media (max-width: 576px) {
+    .feed-container {
+        padding: 30px 18px;
+    }
+
+    .feed-header {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-bottom: 30px;
+    }
+
+    .feed-header h1 {
+        font-size: 27px;
+    }
+
+    .create-btn {
+        padding: 11px 16px;
+        font-size: 13px;
+    }
+
+    .feed-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .post-card {
+        padding: 20px;
+    }
+}
